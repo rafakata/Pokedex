@@ -1,0 +1,80 @@
+@import url('theme.css');
+@import url('style.css');
+
+body {
+    background: var(--fondobody);
+}
+
+.pokemon-page {
+    max-width: 960px;
+    margin: 3rem auto 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: transparent;
+    padding: 0;
+}
+
+.pokemon-nombre {
+    font-size: 2.5rem;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 0.5rem;
+    margin-top: 2rem;
+}
+
+.pokemon-id {
+    font-size: 1.3rem;
+    color: #333;
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+.pokemon-tipo {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+}
+
+.category {
+    display: inline-block;
+    padding: 6px 14px;
+    background-color: #e9ecef;
+    border-radius: 20px;
+    font-size: 1rem;
+    color: #555;
+}
+
+.pokemon-imagen {
+    width: 400px;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.pokemon-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.pokemon-descripcion {
+    max-width: 800px;
+    margin: 0 auto 2rem auto;
+    text-align: center;
+}
+
+.pokemon-descripcion p {
+    line-height: 1.6;
+    color: #222;
+    margin-bottom: 1.5rem;
+}
+
+.pokemon-descripcion a {
+    color: #0074d9;
+    text-decoration: underline;
+    font-weight: bold;
+}

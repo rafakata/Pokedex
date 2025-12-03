@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <title>Pokédex - Inicio</title>
+    <meta charset="UTF-8" />
+    <meta name="description" content="Una versión web de la Pokédex de Pokémon" />
+    <meta name="keywords" content="pokemon, pokedex, juegos, nintendo" />
+    <meta name="author" content="Rafael Medina Quelle" /> <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/stylesheets/style.css" />
+    <script src="/javascripts/app.js"></script>
+  </head>
+
+  <body>
+    <main>
+
+      <%- include("partials/main-menu") %>
+
+      <section class="cards">
+        <h2>Pokémon Registrados</h2>
+        <div class="inner">
+
+          <% pokemones.forEach(element => { %>
+            <a href="/pokemon/<%= element.id %>">
+              <div class="card" data-tipos="<%= element.tipo.join(',') %>">
+                <img src="<%= element.imagen %>" alt="<%= element.nombre %>">
+                <h3><%= element.numero %></h3> 
+                <h3><%= element.nombre %></h3>
+                <div>
+                  <% element.tipo.forEach(t => { %>
+                    <span class="category"><%= t %></span>               
+                  <% }) %>
+                </div>
+              </div>    
+            </a>     
+          <% }) %>
+
+        </div>
+      </section>
+      </main>
+
+    <%- include("partials/footer") %>
+    <script src="/javascripts/app.js"></script>
+  </body>
+</html>

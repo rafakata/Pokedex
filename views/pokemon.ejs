@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokémon - <%= pokemon.nombre %> </title>
+    <link rel="stylesheet" href="/stylesheets/style.css">
+    <link rel="stylesheet" href="/stylesheets/pokemon.css"> 
+    <script src="/javascripts/app.js"></script>
+</head>
+<body>
+    <%- include('partials/main-menu')  %> 
+    
+    <main class="pokemon-page">
+        <h1 class="pokemon-nombre"><%= pokemon.nombre %></h1>
+        <div class="pokemon-id">#<%= pokemon.numero %></div>
+        <div class="pokemon-tipo">
+            <% pokemon.tipo.forEach(tipo => { %>
+                <span class="category"><%= tipo %></span>
+            <% }) %>
+        </div>
+        <div class="pokemon-imagen">
+            <img src="<%= pokemon.imagen %>" alt="<%= pokemon.nombre %>">
+        </div>
+        <div class="pokemon-descripcion">
+            <p><%- pokemon.descripcion %></p>
+            <a href="/">Volver a la Pokédex</a>
+        </div>
+    </main>
+    
+    <%- include("partials/footer")  %> 
+
+</body>
+</html>
